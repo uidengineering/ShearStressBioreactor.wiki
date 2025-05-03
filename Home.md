@@ -4,7 +4,7 @@ Design an affordable stem-cell bioreactor intended for use in research laborator
 
 ## Project History
 
-### 2024/25 Academic Year [original repository](https://github.com/TheOneTrueGibby/ShearStressBioreactor)
+### 2024/25 Academic Year [(original repository)](https://github.com/TheOneTrueGibby/ShearStressBioreactor)
 
 #### Team Members
 
@@ -12,7 +12,7 @@ Design an affordable stem-cell bioreactor intended for use in research laborator
 * Dillon West (BE)
 * Nathan Nelson (BE)
 
-### 2023/24 Academic Year [original repository](https://github.com/CJ5518/ShearStressBioreactor)
+### 2023/24 Academic Year [(original repository)](https://github.com/CJ5518/ShearStressBioreactor)
 
 #### Team Members
 
